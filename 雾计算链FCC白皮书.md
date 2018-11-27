@@ -31,7 +31,6 @@
 ![雾计算发展状况](https://github.com/forkcompute/FogComputing/blob/master/upload/img/fog_compute_market.png)
 
 为了迎合这一市场的发展，业界巨头包括微软，思科，华为，阿里等纷纷推出自己的雾计算解决方案，以满足市场的需求。
-为了迎合这一市场的发展，业界巨头包括微软，思科，华为，阿里等纷纷推出自己的雾计算解决方案，以满足市场的需求。
 
 ![家庭雾计算解决方案](https://github.com/forkcompute/FogComputing/blob/master/upload/img/homefog.png)
 
